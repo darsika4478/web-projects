@@ -1,0 +1,411 @@
+/*properties page css*/
+
+
+.title41 {
+    font-size: 24px;
+    color: darkblue;
+}
+
+.h1_41 {
+    font-size: 32px;
+    color: darkblue;
+    margin-top: 20px;
+}
+
+.bttn41 {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 15px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.bttn41:hover {
+    background-color: navy;
+}
+
+/* Styling for the image box */
+.imgmahi {
+    width: 150px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Styling the property details */
+.property-details1 {
+    text-align: left;
+    margin: 20px auto;
+    max-width: 800px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.h2_41, .h3_4a, .h3_4aa, .h3_4b, .h4ppp {
+    color: darkblue;
+}
+
+.ul_4a {
+    list-style-type: square;
+    margin-left: 20px;
+}
+
+.li_4a {
+    margin-bottom: 10px;
+}
+
+.p4a, .pr33, .pmahi {
+    font-size: 16px;
+    color: #555;
+}
+
+.pr33 {
+    margin-bottom: 20px;
+}
+
+/* Contact Information Styling */
+.h4ppp {
+    margin-top: 20px;
+    font-size: 18px;
+    color: darkblue;
+}
+
+
+
+/*--------------------------------*/
+
+
+
+/* Center the form container */
+
+
+/* Center and style the form header */
+.h2_1 {
+    color: #cbd1d3;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Style for labels and form input fields */
+.div1 {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #e8b7b7;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Style for text area */
+textarea {
+    height: 100px;
+}
+
+/* Owner Details section */
+.owner-details {
+    margin-top: 15px;
+}
+
+/* Submit button styling */
+.submit1 {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit1:hover {
+    background-color: #218838;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .addProperties {
+        width: 90%;
+        padding: 15px;
+    }
+}
+
+
+/*-------------pEditProperty----------------*/
+
+
+/* Header styling */
+h3.edith3 {
+    text-align: center;
+    color: Darkblue;
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Centered form container */
+.editData {
+    background-color: white;
+    width: 40%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(167, 107, 107, 0.1);
+}
+
+/* Table styling */
+table.table3 {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+/* Table rows styling */
+tr.tr3 {
+    height: 50px;
+}
+
+/* Table data cell styling */
+td.td3 {
+    font-size: 16px;
+    padding: 10px;
+    color: Darkblue;
+    font-weight: bold;
+    text-align: left;
+    width: 50%;
+}
+
+/* Input fields styling */
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Submit button styling */
+input.submit3 {
+    background-color: Darkblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input.submit3:hover {
+    background-color: #0056b3;
+}
+
+/* Edit cell background */
+td.edit-cell {
+    background-color: #d4edda; /* Light green background */
+}
+
+/* Delete cell background */
+td.delete-cell {
+    background-color: #f8d7da; /* Light red background */
+}
+
+/* Style for Edit link */
+a.edit-link {
+    text-decoration: none;
+    color: white;
+    background-color: green;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+a.edit-link:hover {
+    background-color: darkgreen;
+}
+
+/* Style for Delete link */
+a.delete-link {
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+a.delete-link:hover {
+    background-color: darkred;
+}
+
+
+
+/* Responsive design for smaller screens */
+@media screen and (max-width: 768px) {
+    .editData {
+        width: 90%;
+    }
+
+    table.table3 {
+        width: 100%;
+    }
+
+    h3.edith3 {
+        font-size: 20px;
+    }
+
+    td.td3 {
+        font-size: 14px;
+    }
+}
+
+
+/*--------------------pSubmitAddPropertyIndex-----------------------------*/
+
+/* General body styling */
+
+
+/* Header styling */
+h1.edith1 {
+    text-align: center;
+    color: Darkblue;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Container for the table */
+.EditProperty {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Table headers styling */
+th.coll {
+    background-color: Darkblue;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* Table rows styling */
+td {
+    padding: 10px;
+    font-size: 14px;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+/* Hover effect for table rows */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Links inside the table for Edit and Delete */
+a {
+    text-decoration: none;
+    color: Darkblue;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* Add Property button styling */
+li.list a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: blue;
+}
+
+li.list a:hover {
+    background-color: Darkblue;
+    color: #fff;
+}
+
+
+
+
+
+.property-list-title {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 36px;
+    color: darkblue;
+}
+
+.property-listings {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Styling for each property card */
+.property-card {
+    background-color: white;
+    width: 300px;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.property-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.property-title {
+    font-size: 20px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.property-price {
+    font-size: 18px;
+    margin: 10px 0;
+    color: darkgreen;
+}
+
+.property-location {
+    font-size: 16px;
+    color: #555;
+}
